@@ -268,6 +268,7 @@
 
   const resetGame = () => {
     state = placeFood(createInitialState());
+    pauseBtn.textContent = "Pause";
     lastTick = performance.now();
     render(state);
   };
